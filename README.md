@@ -138,6 +138,9 @@ The following list showcases open-source AI gateways, LLM proxies, reverse proxi
 18. **[Gravitee API Management](https://github.com/gravitee-io/gravitee-api-management)** [![GitHub_Stars](https://img.shields.io/github/stars/gravitee-io/gravitee-api-management?style=social&color=white)](https://github.com/gravitee-io/gravitee-api-management/stargazers)  
     🪐 Flexible, event-native open-source API management platform (Apache 2.0) covering gateway execution, developer portals, and policy design for streaming and RESTful AI services.
 
+19. **[ai-panel](https://github.com/ai-dashboad/ai-panel)** [![GitHub_Stars](https://img.shields.io/github/stars/ai-dashboad/ai-panel?style=social&color=white)](https://github.com/ai-dashboad/ai-panel/stargazers)  
+    MIT-licensed, self-hosted AI API gateway and token relay written in Go (Kratos) and React. Provides OpenAI and Anthropic compatibility with cross-protocol conversion, multi-upstream key pools with automatic failover, RPM/TPM rate limits, and prepaid usage billing. Deployable with Docker.
+
 ---
 
 ## ⚖️ Key Features Comparison Matrix
